@@ -9,6 +9,7 @@ out/
 .env
 .env.local
 .env.production
+.env.local.example
 
 # Logs
 npm-debug.log*
